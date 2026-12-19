@@ -1,0 +1,16 @@
+# Local reference notebooks & agent instructions
+refs/
+AGENTS.md
+
+# Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large data / credentials
+*.parquet
+*.zip
+kaggle.json
+.env
